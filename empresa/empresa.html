@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculo de Aguinaldo</title>
+  <link rel="stylesheet" href="../css/empresa.css">
+  <script src="../js/empresa.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Calculo de Aguinaldo</h1>
+
+    <label for="nombre">Nombre del empleado:</label>
+    <input type="text" name="nombre" id="nombre" placeholder="Ingresa el nombre">
+
+    <label for="sueldo">Sueldo mensual:</label>
+    <input type="number"name="sueldo" id="sueldo" placeholder="Ejemplo: 8000">
+
+    <label for="meses">Meses trabajados:</label>
+    <input type="number" name="meses "id="meses" placeholder="Ejemplo: 26">
+
+    <button onclick="calcularAguinaldo()">Calcular</button>
+
+    <div id="resultado" class="resultado"></div>
+  </div>
+</body>
+</html>
